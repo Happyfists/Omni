@@ -1,0 +1,14 @@
+{
+    "gameui": [
+        {
+            "element": "chat_log",
+            "action": "hide",
+            "reason": "Omni Core draws its own chat (channel tabs, a combat log beside it, fading lines) in its place. Turn the Omni Core chat off (/oc chat) and the game's chat comes back."
+        },
+        {
+            "element": "party_list",
+            "action": "hide",
+            "reason": "Omni Core draws its own party list (cards with HP, MP and TP, buffs beside them) in its place. Turn it off with /oc party and the game's list comes back."
+        }
+    ]
+}

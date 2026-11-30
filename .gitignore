@@ -1,0 +1,18 @@
+# your own saved data (Omni Core writes these next to its files)
+omnicore/tdebuff.txt
+omnicore/adeptus.txt
+omnicore/jachat.txt
+omnicore/loot.txt
+omnicore/loot_seen.txt
+omnicore/rollorder.txt
+omnicore/ultimates_*.txt
+*.new
+Thumbs.db
+desktop.ini
+omnicore/report.txt
+omnicore/updated.txt
+omnicore/private.txt
+omnicore/training.txt
+*.old
+omnicore/adeptus_lines.txt
+omnicore/roe_mine.txt

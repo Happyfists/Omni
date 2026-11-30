@@ -1,0 +1,950 @@
+{
+  "name": "omnicore",
+  "version": "1.3.33",
+  "files": {
+    "LICENSE": {
+      "size": 1339,
+      "sha1": "bfe1584a7479f90e2388508febcb79bcf4e170f8"
+    },
+    "THIRD_PARTY_NOTICES.md": {
+      "size": 3341,
+      "sha1": "2d7966a4ebe47987b1a06fceb26029a95d17b87b"
+    },
+    "oc_action.lua": {
+      "size": 4011,
+      "sha1": "32de3e67c46d327a9c2d2016f3028b1100b883c8"
+    },
+    "oc_adeptus.lua": {
+      "size": 19009,
+      "sha1": "578dc8a421b728e0381674901a44047771777dd4"
+    },
+    "oc_ashim.lua": {
+      "size": 22632,
+      "sha1": "5216234c815d792b7ca466df5ff9639e8348874d"
+    },
+    "oc_bar.lua": {
+      "size": 37225,
+      "sha1": "d7161a5e955c42feb2f41c3d2822d2ddb0de4179"
+    },
+    "oc_buffs.lua": {
+      "size": 21464,
+      "sha1": "df31bf21c40150c91ab78004325cd57489fc24b6"
+    },
+    "oc_bufftimes.lua": {
+      "size": 7980,
+      "sha1": "e13f9692fe57170f503f88a7b194994a53be0966"
+    },
+    "oc_chat.lua": {
+      "size": 65893,
+      "sha1": "4adbc533b2b94a872ca45aeea67c4966e841254d"
+    },
+    "oc_combat.lua": {
+      "size": 10023,
+      "sha1": "002938c6a78255a53cb6ed67f9386fe159733bbf"
+    },
+    "oc_compass.lua": {
+      "size": 16282,
+      "sha1": "b1aef7bb441dc8712932caec0dccd9844a8dfc99"
+    },
+    "oc_currency.lua": {
+      "size": 7424,
+      "sha1": "13732b2dac5ecb329658ab1ae9f960d3bd61b094"
+    },
+    "oc_damage.lua": {
+      "size": 40409,
+      "sha1": "fd9f5f4d50dece49eeb59773e9edf033e96d1933"
+    },
+    "oc_desc.lua": {
+      "size": 8538,
+      "sha1": "1e4684ce828a447971e99541033e35a1df26508c"
+    },
+    "oc_dyna.lua": {
+      "size": 9825,
+      "sha1": "88f698aa394b7259d3012eb31d20e888cfdef29c"
+    },
+    "oc_dyna_data.lua": {
+      "size": 16989,
+      "sha1": "732227559588c22ba196e21933cacf296397e539"
+    },
+    "oc_dynamis.lua": {
+      "size": 6513,
+      "sha1": "835372646afc332be505a41070ecbfa1dd1da2b2"
+    },
+    "oc_gear.lua": {
+      "size": 24742,
+      "sha1": "a837a4f6bfab0b8c5e238c8ed49b7dd8a5ed85b3"
+    },
+    "oc_grid.lua": {
+      "size": 3625,
+      "sha1": "07278aae0c1d388129b3d39470f94043f53c250f"
+    },
+    "oc_health.lua": {
+      "size": 14384,
+      "sha1": "bee98b9f3bac64b06516436cb3706c5b41b5592d"
+    },
+    "oc_jachat.lua": {
+      "size": 10471,
+      "sha1": "8b60bfb7da62dad5a2bd05393071c70b8aadd5b9"
+    },
+    "oc_jailers.lua": {
+      "size": 11174,
+      "sha1": "ed13c6e09989e8eb339916b1f45bb94493914db6"
+    },
+    "oc_look.lua": {
+      "size": 20238,
+      "sha1": "7c4b605df65f853e24c75b14e426335e1fd12678"
+    },
+    "oc_loot.lua": {
+      "size": 30401,
+      "sha1": "5012310957664d032774fb6fe59d9da1728333a8"
+    },
+    "oc_lots.lua": {
+      "size": 18197,
+      "sha1": "6c1de2d8e1af2f6fc1e4f02ce1b129ccaf63f3dc"
+    },
+    "oc_mobinfo.lua": {
+      "size": 9796,
+      "sha1": "13a3b54d9c98ca9259d3b0bda70d45bd4a70ff64"
+    },
+    "oc_multisend.lua": {
+      "size": 11448,
+      "sha1": "e970d2bc9ed9556ef9d1e9499c8c1ec21f2caa8b"
+    },
+    "oc_nyzul.lua": {
+      "size": 4384,
+      "sha1": "4c1684e29658a9076003f922e79001ca282b18de"
+    },
+    "oc_omni.lua": {
+      "size": 13865,
+      "sha1": "9a1e41646213f72ad747084f8a2bdccf567cce7d"
+    },
+    "oc_party.lua": {
+      "size": 38480,
+      "sha1": "dad6974b7cd51a2078e4a2ff7a14c709905e74f1"
+    },
+    "oc_pops.lua": {
+      "size": 1851,
+      "sha1": "bb4ab009f64ab9c929f6a6a694b4d210f8c95086"
+    },
+    "oc_pouches.lua": {
+      "size": 6260,
+      "sha1": "5554ebc7b718a8e8bfc274153a11ea8bdef4a4b6"
+    },
+    "oc_roe.lua": {
+      "size": 23398,
+      "sha1": "dafb284b49c5aa74c801a6b457c3919be7501a36"
+    },
+    "oc_roe_data.lua": {
+      "size": 126588,
+      "sha1": "2002346b838d34251caba6609713afc2e7c8ce2b"
+    },
+    "oc_rolls.lua": {
+      "size": 15551,
+      "sha1": "756f00d16e2e708493f65395628b1484f8203eef"
+    },
+    "oc_sell.lua": {
+      "size": 7697,
+      "sha1": "f389c6a4df53db77ace8107383d602dca038e712"
+    },
+    "oc_sky.lua": {
+      "size": 21070,
+      "sha1": "3eba3e753d9ed67bb335a093e5a2df0665ef363d"
+    },
+    "oc_sparks.lua": {
+      "size": 14871,
+      "sha1": "ee6e47055952cd0e4c9fbf7bc1a6d62e6db4d3ba"
+    },
+    "oc_sparks_shop.lua": {
+      "size": 27430,
+      "sha1": "7181f954b126b4380f87dd5e9c41a0a8008b5855"
+    },
+    "oc_stealth.lua": {
+      "size": 5494,
+      "sha1": "b51f37879c09f27e0f792c3da7fb0ecf1872c814"
+    },
+    "oc_strip.lua": {
+      "size": 17181,
+      "sha1": "739efe4cbd8e8edc087bd2706e8ba01390d2040a"
+    },
+    "oc_talks.lua": {
+      "size": 12127,
+      "sha1": "943ca78d164c5c5e7001b69dc9b99ab1807e75ff"
+    },
+    "oc_tdebuff.lua": {
+      "size": 6203,
+      "sha1": "907c907c1a1a169a952075e90714d4e7e822ca4a"
+    },
+    "oc_th.lua": {
+      "size": 9197,
+      "sha1": "a743a81bf1571be0761d0dedda2f01da6f6ac603"
+    },
+    "oc_tools.lua": {
+      "size": 19281,
+      "sha1": "0c3de53ec963b7479c7e3a29ec9e9f6034232a4e"
+    },
+    "oc_training.lua": {
+      "size": 10926,
+      "sha1": "674c6314ce123e77381a097b10715df0336c149d"
+    },
+    "oc_trove.lua": {
+      "size": 6869,
+      "sha1": "01a9a635afbe8701aaa387b2bfd91fef9cbbce02"
+    },
+    "oc_trust_data.lua": {
+      "size": 3819,
+      "sha1": "8b557422df36ceaa746ec9b239dc0c0706092bc5"
+    },
+    "oc_trustjobs.lua": {
+      "size": 4300,
+      "sha1": "7744355347f4244d46a0f24172664cadcb4f4a07"
+    },
+    "oc_trusts.lua": {
+      "size": 11644,
+      "sha1": "02961d4eb982523f1b50dc21cd9fbaee89c6f0e9"
+    },
+    "oc_ultimates.lua": {
+      "size": 22746,
+      "sha1": "cbf62d24ca6fca08ab3db25358b1e4f3bdf0fd51"
+    },
+    "oc_update.lua": {
+      "size": 14159,
+      "sha1": "ed11f4a82aae1708c83e1998a13647193f78e1f0"
+    },
+    "oc_vbattle.lua": {
+      "size": 26286,
+      "sha1": "1522519570c8e44d6841f9c0e6f8a9f125567867"
+    },
+    "oc_venture_bosses.lua": {
+      "size": 18962,
+      "sha1": "1ddf70ee1d468ce404b9f323a1b62d8dd7c938a7"
+    },
+    "oc_venture_mobs.lua": {
+      "size": 7720,
+      "sha1": "d475cb074832a44f20a533c0cd29de34c077fea2"
+    },
+    "oc_ventures.lua": {
+      "size": 33436,
+      "sha1": "dfd0d81ee85e865916356e5ec943058a3b4aa104"
+    },
+    "omni/AVHELPER_LICENSE": {
+      "size": 1068,
+      "sha1": "cee01fe8b0d23a3dd2003d8c4e669f51dbb7b92a"
+    },
+    "omni/GPL-3.0_LICENSE": {
+      "size": 35149,
+      "sha1": "31a3d460bb3c7d98845187c716a30db81c44b615"
+    },
+    "omni/HXUI_LICENSE": {
+      "size": 1158,
+      "sha1": "b68b2c7cc259c522c4778ab581d5d927093330d6"
+    },
+    "omni/JOURNAL_LICENSE": {
+      "size": 1070,
+      "sha1": "454e8a16994223b75b96eac46d457dfd9449eef7"
+    },
+    "omni/REMAPSTER_LICENSE": {
+      "size": 20489,
+      "sha1": "e249f142621b6cc522699beff3cf96a92288cb33"
+    },
+    "omni/SIDEKICK_LICENSE": {
+      "size": 1065,
+      "sha1": "6aa0202235a8c08df2128309002999e3f7debbc7"
+    },
+    "omni/TROVE_LICENSE": {
+      "size": 1096,
+      "sha1": "92864ce74083eb00e8c303d8cd527efed5e4f148"
+    },
+    "omni/abydata/atma_data.lua": {
+      "size": 22712,
+      "sha1": "c651ae65d2c01593608788e7ee5428d70e75387e"
+    },
+    "omni/abydata/catseye_drops.lua": {
+      "size": 25694,
+      "sha1": "4ea86b057e00ccac2d6016c8a8f1098f1a918e17"
+    },
+    "omni/abydata/empy_data.lua": {
+      "size": 50546,
+      "sha1": "cabae11f9e20912e868205724c7b8751b7c0f09c"
+    },
+    "omni/assets/jobicons.png": {
+      "size": 30081,
+      "sha1": "e15c0be41f9296af4545ef7550184510819d1b1f"
+    },
+    "omni/core/currency.lua": {
+      "size": 9553,
+      "sha1": "41ce8a85507c6b2b48e21beafc7b0d83e96b77df"
+    },
+    "omni/core/points.lua": {
+      "size": 9303,
+      "sha1": "89a238f8931c7dc491c41904e407e9eb7e7851dd"
+    },
+    "omni/craft_recipes.lua": {
+      "size": 429560,
+      "sha1": "afa469827663e360c5d079241aae4f55e3dc2a1e"
+    },
+    "omni/images/bg_sea.png": {
+      "size": 565485,
+      "sha1": "6751ed20c3ad1ba1ba4718c40806ed72a7b0723b"
+    },
+    "omni/images/bg_sky.png": {
+      "size": 456161,
+      "sha1": "a829aae665ae2f580264e037fbf4d57acf0887fd"
+    },
+    "omni/images/card_bastok.png": {
+      "size": 241511,
+      "sha1": "f1d0d77e4bda767eac41ffa4a86aec9538053e40"
+    },
+    "omni/images/card_beaucedine.png": {
+      "size": 224006,
+      "sha1": "bc05cd3ab6e9e8a85fbb8d3de3385b0a7333d252"
+    },
+    "omni/images/card_buburimu.png": {
+      "size": 224336,
+      "sha1": "00428b726885447a7c9859ae006cebc98561064b"
+    },
+    "omni/images/card_jeuno.png": {
+      "size": 225077,
+      "sha1": "f2e316ac518327e49d7fcaf9d86f67a0d4afcf6a"
+    },
+    "omni/images/card_qufim.png": {
+      "size": 199581,
+      "sha1": "e884e59293bfd3fd37dc9a5e13daa98018a9c0ca"
+    },
+    "omni/images/card_sandoria.png": {
+      "size": 244050,
+      "sha1": "ae26a678388b5399b57d7f1453fc2d479699d0cb"
+    },
+    "omni/images/card_tavnazia.png": {
+      "size": 214907,
+      "sha1": "063f43d2c574b3412e4addac2997a1e39faaeab1"
+    },
+    "omni/images/card_valkurm.png": {
+      "size": 230389,
+      "sha1": "944bc6ee4a5e63f55dc0e04fc5b4cc031c857f93"
+    },
+    "omni/images/card_windurst.png": {
+      "size": 242610,
+      "sha1": "dd894f6be19407ff3a752db9fba2262803ad30d0"
+    },
+    "omni/images/card_xarcabard.png": {
+      "size": 178339,
+      "sha1": "4ecf3b8e7439d93abf53a7d636db9a46a765c268"
+    },
+    "omni/images/plate_bastok.png": {
+      "size": 105736,
+      "sha1": "f28f22dd633d4502a712ca167c4416e7727cb301"
+    },
+    "omni/images/plate_beaucedine.png": {
+      "size": 109867,
+      "sha1": "992c59676507b72c443e36f8b37cd376a12e0c73"
+    },
+    "omni/images/plate_buburimu.png": {
+      "size": 97940,
+      "sha1": "04954e2418493be41c6c43ea00b533a756c0d975"
+    },
+    "omni/images/plate_jeuno.png": {
+      "size": 119328,
+      "sha1": "65a0aac46be3d4c0bdc37ceb05fe3bcad73c2c35"
+    },
+    "omni/images/plate_qufim.png": {
+      "size": 95411,
+      "sha1": "b1836c2be244eb3383f68e649972251a0cbe2856"
+    },
+    "omni/images/plate_sandoria.png": {
+      "size": 104693,
+      "sha1": "58fb71eeedb10154fde38651c0bae67bf5d3280c"
+    },
+    "omni/images/plate_tavnazia.png": {
+      "size": 101422,
+      "sha1": "cb0575d2c0dc36dd94214bd49f13ccaa8f1d8375"
+    },
+    "omni/images/plate_valkurm.png": {
+      "size": 102334,
+      "sha1": "f635d17d22b395a6fa51ff9bae52417d025a14cb"
+    },
+    "omni/images/plate_windurst.png": {
+      "size": 104574,
+      "sha1": "79ae3297fa47f90e9b7bee3f986292819f2894f0"
+    },
+    "omni/images/plate_xarcabard.png": {
+      "size": 77961,
+      "sha1": "9c6d81536af9762502ead813689abb039c33c94e"
+    },
+    "omni/images/pyxis_blue.png": {
+      "size": 52659,
+      "sha1": "bfd08fa3197caf0cb0e9fb0be3e91fe120597f75"
+    },
+    "omni/images/pyxis_gold.png": {
+      "size": 59314,
+      "sha1": "af41d0b80b62821545113af3edc5c301e9a0459c"
+    },
+    "omni/images/pyxis_red.png": {
+      "size": 54293,
+      "sha1": "c80ecc28b2745153a5fc0c8fae9c810d5dca4d10"
+    },
+    "omni/images/sky_map.png": {
+      "size": 1890778,
+      "sha1": "2bd6df03ea443ec82abeeb1cffca2fb6fc301cd5"
+    },
+    "omni/images/star.png": {
+      "size": 328,
+      "sha1": "4f48ab2327069e2c77ae0c0fa77911e69c7f900a"
+    },
+    "omni/lib/actions/buff.lua": {
+      "size": 85216,
+      "sha1": "57005f2f2b9e62c9b84b494a0e597b1ae6a211f1"
+    },
+    "omni/lib/actions/follow.lua": {
+      "size": 1503,
+      "sha1": "b2391da31174649a9e13a49d35a249c5622b2bb8"
+    },
+    "omni/lib/actions/geo.lua": {
+      "size": 26942,
+      "sha1": "59197cfdea3318829966ca1bc5cb7623a18c0a2d"
+    },
+    "omni/lib/actions/heal.lua": {
+      "size": 46881,
+      "sha1": "08b463459966cd0316f6031c5cfb1f0d1a07b460"
+    },
+    "omni/lib/actions/item.lua": {
+      "size": 6509,
+      "sha1": "270d540a800d0d414c619cd58e193a4a605257a7"
+    },
+    "omni/lib/actions/ja.lua": {
+      "size": 3254,
+      "sha1": "8cedca2f27dbf7b062c7e0ecd0db517c19aa9dd8"
+    },
+    "omni/lib/actions/pet.lua": {
+      "size": 7904,
+      "sha1": "717dd223e060f2cb78fc645c1d63dc6793c6b09b"
+    },
+    "omni/lib/actions/recover.lua": {
+      "size": 4691,
+      "sha1": "e14875acc1db9ea83731d1bbb2472f1b7a47c9e1"
+    },
+    "omni/lib/actions/rest.lua": {
+      "size": 5660,
+      "sha1": "463fc2a5c01f48166ce1e042a7b645c359e6b957"
+    },
+    "omni/lib/actions/revive.lua": {
+      "size": 7106,
+      "sha1": "319d8db67b9fc49c0762874a8d2901234da0a377"
+    },
+    "omni/lib/actions/roll.lua": {
+      "size": 24289,
+      "sha1": "4c8d57a2043f9c8aeeafb1a33f6e5df1fca0c533"
+    },
+    "omni/lib/actions/rune.lua": {
+      "size": 9214,
+      "sha1": "1078f7573bdaf4afdeae6cd447a23a9b251a84fb"
+    },
+    "omni/lib/actions/status_removal.lua": {
+      "size": 40090,
+      "sha1": "efb19d42800f1edb693fb38e7fa0306859360b76"
+    },
+    "omni/lib/core/action_core.lua": {
+      "size": 14559,
+      "sha1": "869e6ae2d1a0b51ed0cb58c12b6107e308fee6f6"
+    },
+    "omni/lib/core/afk.lua": {
+      "size": 4433,
+      "sha1": "ae3d403e34938c2a0c0e7cf7ce631ea29af4df12"
+    },
+    "omni/lib/core/automation.lua": {
+      "size": 8620,
+      "sha1": "3afd08a5bcac14c4ca1b31e87e58240c9fb6804f"
+    },
+    "omni/lib/core/common.lua": {
+      "size": 179005,
+      "sha1": "0fd16fff30cd4cde219df281fca124a316f54be8"
+    },
+    "omni/lib/core/lang.lua": {
+      "size": 3671,
+      "sha1": "968022ca455b430e8beec981122844fb86db5f24"
+    },
+    "omni/lib/core/parse_packets.lua": {
+      "size": 5924,
+      "sha1": "408716abcee9e8132426983191e2f94c2d2d7907"
+    },
+    "omni/lib/core/party_share.lua": {
+      "size": 14728,
+      "sha1": "cb08a0721dc157dfb10ffba2ed7406369f3dae84"
+    },
+    "omni/lib/core/roll_strategy.lua": {
+      "size": 8076,
+      "sha1": "6d714c46b3b885fa121d394b61c2c8b961540199"
+    },
+    "omni/lib/core/targets.lua": {
+      "size": 11002,
+      "sha1": "3fb94259728cb5d450686e112af13dbaa0db3dab"
+    },
+    "omni/lib/core/vanadiel.lua": {
+      "size": 7283,
+      "sha1": "dc371854cb474fbd77b162e6561a7f10322674cc"
+    },
+    "omni/lib/jobs/all_abilities.lua": {
+      "size": 25032,
+      "sha1": "147bfad1aaf9ba0e447fca13fdddd1a9b241ceee"
+    },
+    "omni/lib/jobs/bard.lua": {
+      "size": 29472,
+      "sha1": "31803ce6364b47783a71f448c819149206bba05b"
+    },
+    "omni/lib/jobs/beastmaster.lua": {
+      "size": 6468,
+      "sha1": "961a4c0eb7fe7cacf9a203c0b792fbbd96e6d9b0"
+    },
+    "omni/lib/jobs/black_mage.lua": {
+      "size": 3292,
+      "sha1": "26e1e300e365239821e6110fca72793417c3e107"
+    },
+    "omni/lib/jobs/blue_mage.lua": {
+      "size": 12971,
+      "sha1": "46e098db99b0311e0fbb6767506e64cbc2903220"
+    },
+    "omni/lib/jobs/corsair.lua": {
+      "size": 12124,
+      "sha1": "faba79c02f9afab2db1e887c139a26a1cbe5f072"
+    },
+    "omni/lib/jobs/dancer.lua": {
+      "size": 9112,
+      "sha1": "a88099033a0f543b25ae376d8dc9466d3c578e39"
+    },
+    "omni/lib/jobs/dark_knight.lua": {
+      "size": 9778,
+      "sha1": "7594a389ce378bc910f0578fdcee5ffe6ede8ccc"
+    },
+    "omni/lib/jobs/dragoon.lua": {
+      "size": 1586,
+      "sha1": "61de3bd4de79e8428971a5491b33b15a6daf6931"
+    },
+    "omni/lib/jobs/geomancer.lua": {
+      "size": 27914,
+      "sha1": "2c003ed7bcc141373239c1fc367d7016c37f22eb"
+    },
+    "omni/lib/jobs/monk.lua": {
+      "size": 3311,
+      "sha1": "8b54f8c791bc8ad7f49d3a62ca84a37224d4a156"
+    },
+    "omni/lib/jobs/ninja.lua": {
+      "size": 7031,
+      "sha1": "10219e1e335674ffcc16fcc54348418172623709"
+    },
+    "omni/lib/jobs/paladin.lua": {
+      "size": 8543,
+      "sha1": "ea43f92356f282ebd51f8a5a48aca24a4c97c417"
+    },
+    "omni/lib/jobs/puppetmaster.lua": {
+      "size": 8242,
+      "sha1": "44a705111db3f557b3e45e703ee7abf2a514a4a1"
+    },
+    "omni/lib/jobs/ranger.lua": {
+      "size": 2815,
+      "sha1": "679dba74fd6b1f373bfbb996630848014babbaec"
+    },
+    "omni/lib/jobs/red_mage.lua": {
+      "size": 23526,
+      "sha1": "144e11a76aa749dedd1633cd1ef5aaf70347d1b5"
+    },
+    "omni/lib/jobs/rune_fencer.lua": {
+      "size": 23343,
+      "sha1": "1de29f40ab331122f69e5f0b544fbba18122f360"
+    },
+    "omni/lib/jobs/samurai.lua": {
+      "size": 2149,
+      "sha1": "afabf9c3383055fe75191ef358f186ade22ae34b"
+    },
+    "omni/lib/jobs/scholar.lua": {
+      "size": 35593,
+      "sha1": "f9a3e5a6e2611f3a98d883864fc7536fdc07606c"
+    },
+    "omni/lib/jobs/summoner.lua": {
+      "size": 4136,
+      "sha1": "691c0ae4072e9dd4580672a8ae8cbe2477618e55"
+    },
+    "omni/lib/jobs/thief.lua": {
+      "size": 1410,
+      "sha1": "79e9c2fed49b983b9b88ac33f5cec82eaa4fd03b"
+    },
+    "omni/lib/jobs/warrior.lua": {
+      "size": 3187,
+      "sha1": "15fbc15ec723c930afec49832f8b6d942d0eff87"
+    },
+    "omni/lib/jobs/white_mage.lua": {
+      "size": 32637,
+      "sha1": "8b9abe6638a3da2c4c65661b127ec6b8cc47f3a3"
+    },
+    "omni/lib/ui/components.lua": {
+      "size": 153898,
+      "sha1": "56f856351d8a7547c3577a1b1bc88f7477d7fc39"
+    },
+    "omni/lib/ui/config.lua": {
+      "size": 87706,
+      "sha1": "8f0d9a742bc1860a4ce9ba7501f13b6cda378961"
+    },
+    "omni/lib/ui/panel.lua": {
+      "size": 26170,
+      "sha1": "e29cf1a5b3836b31bb05be7c86ebcc8de433621c"
+    },
+    "omni/lib/ui/tooltips.lua": {
+      "size": 18896,
+      "sha1": "ab66518a0843b4116578e1486ad4ec63b31a3aea"
+    },
+    "omni/omni_abyatma.lua": {
+      "size": 10386,
+      "sha1": "d8a7750eaaa93961d64fa933e6173633abe602a1"
+    },
+    "omni/omni_abyempy.lua": {
+      "size": 11299,
+      "sha1": "030ebfc0deda545f5aa6bf295de6c3c26c9f9583"
+    },
+    "omni/omni_abypops.lua": {
+      "size": 35808,
+      "sha1": "0a45a7e9cea2d6d5e203a4873676b5e0b077d4e1"
+    },
+    "omni/omni_abyssea.lua": {
+      "size": 45423,
+      "sha1": "7cb58ab91b8b5e2b4045a1a3cdfb20821dc5cbc3"
+    },
+    "omni/omni_abyweapons.lua": {
+      "size": 32711,
+      "sha1": "cd44194264ef8bc1f1d8263295f937ae19f867cf"
+    },
+    "omni/omni_action.lua": {
+      "size": 3896,
+      "sha1": "8bc4f0eaed2ef7efc5b518ed6b4ba7cf18c05f24"
+    },
+    "omni/omni_av.lua": {
+      "size": 75229,
+      "sha1": "f22c30b742ec3171d7dd60dda5433cc4ff464003"
+    },
+    "omni/omni_blu.lua": {
+      "size": 44335,
+      "sha1": "543819e35bcc4b7ac2397f69f1df40b1e48857ee"
+    },
+    "omni/omni_craftbook.lua": {
+      "size": 54138,
+      "sha1": "2f49e6ba623e987d20ca04e7d36cc4913fc8bf48"
+    },
+    "omni/omni_fx.lua": {
+      "size": 52203,
+      "sha1": "4f387daade8a7e9daf116164e043c2c8931ca10d"
+    },
+    "omni/omni_pinyin.lua": {
+      "size": 69511,
+      "sha1": "3c2d8d9afd68e25db0303b2ec6f6f0a6331d03e5"
+    },
+    "omni/omni_pup.lua": {
+      "size": 40878,
+      "sha1": "34ee30dfd663f93b4a27117b62a30808f73b9f4d"
+    },
+    "omni/omni_pyxis.lua": {
+      "size": 74097,
+      "sha1": "b9dbe7e4c9e22bb1ea068c8e237b2e8194ab6dcb"
+    },
+    "omni/omni_schbar.lua": {
+      "size": 62884,
+      "sha1": "171150ec5570766f8c7878c25452ac4723c484fa"
+    },
+    "omni/omni_translate.lua": {
+      "size": 95581,
+      "sha1": "56d24baa74d06bc5f0750cd378c58404ddeced0d"
+    },
+    "omni/omni_translate.ps1": {
+      "size": 7806,
+      "sha1": "8c4f049b34df62af8d7e213f9a3775c340f066f3"
+    },
+    "omni/plugins/dailies.lua": {
+      "size": 23214,
+      "sha1": "45343987cc224a90bd534e220170611d86bae504"
+    },
+    "omni/plugins/data/af_relic.lua": {
+      "size": 110260,
+      "sha1": "6ebee14dfa658e70448f9411dc43386cdd5a38e5"
+    },
+    "omni/plugins/data/augment_values.lua": {
+      "size": 37911,
+      "sha1": "00d955261058e01a06c54472ef75abffd4fd44af"
+    },
+    "omni/plugins/data/blu_hints.lua": {
+      "size": 189825,
+      "sha1": "b65469ae41cb5b814b0f1931d7cab0cc29c30f00"
+    },
+    "omni/plugins/data/scroll_data.lua": {
+      "size": 28788,
+      "sha1": "20194cec89ea2c418efede249a54f4b45a1ae9a3"
+    },
+    "omni/plugins/data/scroll_sources.lua": {
+      "size": 89791,
+      "sha1": "93f868ca688a21b7feae1275f799f776c844bc94"
+    },
+    "omni/plugins/data/sparks_map.lua": {
+      "size": 47009,
+      "sha1": "7423f5e7e2403089b93eba95906c9f553feb41ad"
+    },
+    "omni/plugins/data/venture_mobs.lua": {
+      "size": 7550,
+      "sha1": "fcf80f2afaa119389a6f1000b5065fc57c40fb66"
+    },
+    "omni/plugins/data/venture_vnms.lua": {
+      "size": 18657,
+      "sha1": "b6fa66e30500de356320c6da8ff363f141f31731"
+    },
+    "omni/plugins/data/venture_zones.lua": {
+      "size": 9333,
+      "sha1": "9cbdeb6d10914b9b437d2b353508df236f1ca444"
+    },
+    "omni/plugins/data/ws_data.lua": {
+      "size": 29113,
+      "sha1": "d24fbfa6afe10eb9d815d604b894ddae5976e4f1"
+    },
+    "omni/plugins/lumoria.lua": {
+      "size": 52400,
+      "sha1": "b64d331152e2fd11cc39d797ff9b3d649d053039"
+    },
+    "omni/plugins/odious_codex.lua": {
+      "size": 31118,
+      "sha1": "c4f5186c386a13fb71bd779596c1f01fc60c8dd4"
+    },
+    "omni/plugins/profile.lua": {
+      "size": 58850,
+      "sha1": "37253512d3e256deb2713f91f7799351e8d519c9"
+    },
+    "omni/plugins/scrolls.lua": {
+      "size": 29436,
+      "sha1": "398128c070d3926db2719abb4723b014573e1dac"
+    },
+    "omni/plugins/vnm.lua": {
+      "size": 39675,
+      "sha1": "29732db852c47852282ce5de7694bb3ef6f00fb0"
+    },
+    "omni/pyxis_augmax.lua": {
+      "size": 4037,
+      "sha1": "50dbe863dcea63ba32523e4211cb3a8f958ca584"
+    },
+    "omni/pyxis_augs.lua": {
+      "size": 34625,
+      "sha1": "5135cd356073bb30e63e98b3ac85db85a629df0a"
+    },
+    "omni/qdata/actors.lua": {
+      "size": 35897,
+      "sha1": "1b592b1b1458ee032b8120c78575dfaae3879d14"
+    },
+    "omni/qdata/missions.lua": {
+      "size": 5330,
+      "sha1": "d204130269a5f6923097045c88f57eddf10eeaf5"
+    },
+    "omni/qdata/missions/abyssea.lua": {
+      "size": 9994,
+      "sha1": "be2033c0b9d8727fe1ea834cd23240c1ff4f3799"
+    },
+    "omni/qdata/missions/acp.lua": {
+      "size": 9728,
+      "sha1": "bc1a9cc5b96406cbd7961760e6c91124ad822c83"
+    },
+    "omni/qdata/missions/adoulin.lua": {
+      "size": 30745,
+      "sha1": "9a7dda5bfe8437cd86f6271f72ab25ad966276e7"
+    },
+    "omni/qdata/missions/asa.lua": {
+      "size": 12968,
+      "sha1": "1f25ea2ee92dbb9300e40a85924e2053e0c8f7f1"
+    },
+    "omni/qdata/missions/assault.lua": {
+      "size": 1690,
+      "sha1": "03745b131fe922b6c43708f7710180f199bbbdb6"
+    },
+    "omni/qdata/missions/bastok.lua": {
+      "size": 15074,
+      "sha1": "39a03bd464f9a7ff488e8448c4d42625b2877633"
+    },
+    "omni/qdata/missions/campaign.lua": {
+      "size": 8586,
+      "sha1": "c87e14110c531358e29359212fe0fc6ddfde3465"
+    },
+    "omni/qdata/missions/cop.lua": {
+      "size": 30756,
+      "sha1": "f9e14a29a273761663eb7d92aec63ae56447fceb"
+    },
+    "omni/qdata/missions/mkd.lua": {
+      "size": 13505,
+      "sha1": "dc81ae349a4ec7a82743e5694baf8ea5417f54d2"
+    },
+    "omni/qdata/missions/rov.lua": {
+      "size": 31123,
+      "sha1": "0bfcf4cf9c0c2c503621712fbd4b729fdfe8efe6"
+    },
+    "omni/qdata/missions/roz.lua": {
+      "size": 10514,
+      "sha1": "f312677f00ec866012272cf721da51b98219ff6e"
+    },
+    "omni/qdata/missions/sandy.lua": {
+      "size": 23338,
+      "sha1": "c0f9e1d170f44a5bcf8ca107323a4a9e64cda6b2"
+    },
+    "omni/qdata/missions/toau.lua": {
+      "size": 18374,
+      "sha1": "b430ab7887729441469c05f5c93c8a29e92098ab"
+    },
+    "omni/qdata/missions/tvr.lua": {
+      "size": 26094,
+      "sha1": "25e6c4cc12ffc148125763a7e034fcc8792be854"
+    },
+    "omni/qdata/missions/windurst.lua": {
+      "size": 17854,
+      "sha1": "6c91997ead2c516efb527b6fdf492b38b89d08a6"
+    },
+    "omni/qdata/missions/wotg.lua": {
+      "size": 24790,
+      "sha1": "fc0acb170cdcd27c57f88ff8a67dd194ebbd0955"
+    },
+    "omni/qdata/quests.lua": {
+      "size": 4693,
+      "sha1": "3e6e012d1095b5ca4ff429fdb19cf3a1869d9c7f"
+    },
+    "omni/qdata/quests/bastok.lua": {
+      "size": 32441,
+      "sha1": "11212ea537dd6313ffd617b2b54456db911cca33"
+    },
+    "omni/qdata/quests/crystal.lua": {
+      "size": 26630,
+      "sha1": "b7c2cc9dacba97d2a016d055a853f7f7f3f14a59"
+    },
+    "omni/qdata/quests/jeuno.lua": {
+      "size": 22757,
+      "sha1": "6c7afeba738dc14fc402c494a765016c4c257a4c"
+    },
+    "omni/qdata/quests/other.lua": {
+      "size": 37861,
+      "sha1": "8fb41f97b13d737fa6a03de11c01812c96b577ee"
+    },
+    "omni/qdata/quests/outlands.lua": {
+      "size": 29975,
+      "sha1": "8160713c62b71c7b659c0fa07b68edec970b08a1"
+    },
+    "omni/qdata/quests/sandoria.lua": {
+      "size": 33375,
+      "sha1": "f7f2144501673a43ecf01d9c3314c645be3bf0a6"
+    },
+    "omni/qdata/quests/steps/bastok.lua": {
+      "size": 7674,
+      "sha1": "1aaac0f8a4588f10de039a5737c1a014a9722d9d"
+    },
+    "omni/qdata/quests/steps/crystal.lua": {
+      "size": 34369,
+      "sha1": "bbb908f14f6e3d4e598cdfa70baa918ecedd7724"
+    },
+    "omni/qdata/quests/steps/jeuno.lua": {
+      "size": 3116,
+      "sha1": "8297053496999b256545855fec7f6f78cb8c0173"
+    },
+    "omni/qdata/quests/steps/other.lua": {
+      "size": 7289,
+      "sha1": "33209b953d438873fe8186b76be441a733f3c831"
+    },
+    "omni/qdata/quests/steps/outlands.lua": {
+      "size": 4068,
+      "sha1": "67112beb28a6a0c2bcb6bf65e8915ddede13b76a"
+    },
+    "omni/qdata/quests/steps/sandoria.lua": {
+      "size": 6513,
+      "sha1": "44b18e740e9839e1b549d7de9ed6c5bce7594321"
+    },
+    "omni/qdata/quests/steps/whitegate.lua": {
+      "size": 5266,
+      "sha1": "3c085a52524fb9747273f361888dd34a904ccea5"
+    },
+    "omni/qdata/quests/steps/windurst.lua": {
+      "size": 6962,
+      "sha1": "3a9aec37f6183e336497a9eda01d0db5cfaae7f2"
+    },
+    "omni/qdata/quests/whitegate.lua": {
+      "size": 23220,
+      "sha1": "83848f1ac66541c9d1ee0d1141eae09c417b7b4f"
+    },
+    "omni/qdata/quests/windurst.lua": {
+      "size": 48040,
+      "sha1": "7583b94654a5dc2f7d6dc0d57166448d0f676e00"
+    },
+    "omni/themes/amethyst.lua": {
+      "size": 4751,
+      "sha1": "a0c3c5b0ad29cde4be704a64108d73ac38605814"
+    },
+    "omni/themes/blackgold.lua": {
+      "size": 4588,
+      "sha1": "10e3e9390b7b08411251cb711416872ecdae9687"
+    },
+    "omni/themes/crimson.lua": {
+      "size": 4756,
+      "sha1": "9cc051a60b2edbe40ea4c57b7364c5a5825e58f9"
+    },
+    "omni/themes/crystal.lua": {
+      "size": 4558,
+      "sha1": "b47c353b5aebaf588464359fcb27b848f95b87ae"
+    },
+    "omni/themes/default.lua": {
+      "size": 4549,
+      "sha1": "82c0260f715d47cdc6ab20ecc7f1175ebdfb814c"
+    },
+    "omni/themes/emerald.lua": {
+      "size": 4756,
+      "sha1": "6f4be50c63472e1b1265d98eca237b9006e96ef3"
+    },
+    "omni/themes/frost.lua": {
+      "size": 4748,
+      "sha1": "d5dfb57ef70c886682743c165dec9b891ac65633"
+    },
+    "omni/themes/omni.lua": {
+      "size": 4510,
+      "sha1": "19ab5111bdf86880a13861335169a903804d87cc"
+    },
+    "omni/themes/slate.lua": {
+      "size": 4756,
+      "sha1": "5e24474980ee426126dcb2cb317ee319ebf3d234"
+    },
+    "omni/trove_host.lua": {
+      "size": 33932,
+      "sha1": "6dac298ebcf75f3541ab2249210165e0331ec3eb"
+    },
+    "omni/utils/packet.lua": {
+      "size": 4164,
+      "sha1": "d5aee84a8a9e1f9e7da41ee704154a56233ed32e"
+    },
+    "omni/utils/ui.lua": {
+      "size": 20661,
+      "sha1": "7311ffce82f35834070f45ee176baa8a28e0181e"
+    },
+    "omni_healer_ui.lua": {
+      "size": 73030,
+      "sha1": "181ba4e1860f9a6a306cf95ad2aa31cce9926911"
+    },
+    "omni_pops.lua": {
+      "size": 52822,
+      "sha1": "f226028e10e9bf09b6e3d757b04f5ad7b44cedc5"
+    },
+    "omni_quests.lua": {
+      "size": 41895,
+      "sha1": "ea5d54b7affc1ea9f472d0e84b116a594e7c2323"
+    },
+    "omni_schbar.lua": {
+      "size": 78551,
+      "sha1": "f7c77e1d7549555f4a68c79098f6878a42d46eef"
+    },
+    "omni_sidekick.lua": {
+      "size": 93925,
+      "sha1": "c727003703b7f1076ef27aaecf1d117372fd772d"
+    },
+    "omni_translate.lua": {
+      "size": 95826,
+      "sha1": "7dbe2962eda71eb8357019dba58010ba989975f3"
+    },
+    "omnicore.lua": {
+      "size": 141392,
+      "sha1": "a7ee0bdcad0c8aadd1793f02214a004971b801bc"
+    },
+    "vanacore.json": {
+      "size": 568,
+      "sha1": "448eab1a98835e8199cd67bc0d391b318ecb052a"
+    }
+  }
+}
